@@ -1,6 +1,6 @@
 # Meng Gao — personal research website
 
-Version 1.0.0
+Version 2.0.0
 
 Research-first personal website exploring Earth through polarized light and computation. Plain HTML and CSS; no build dependencies.
 
@@ -9,6 +9,9 @@ Research-first personal website exploring Earth through polarized light and comp
 - `index.html`: homepage, research themes and resources.
 - `papers.html`: research-story landing page.
 - `assets/style.css`: shared responsive dark theme.
+
+- `science/`: research directory and seven topic pages with scientific questions, methods, papers and tools.
+- `assets/theme.js`: persistent light/dark toggle.
 
 ## Local preview
 
@@ -20,7 +23,7 @@ In GitHub Settings → Pages, select Deploy from a branch, `main`, `/ (root)`. T
 
 ## Design direction
 
-Keep the name and affiliation understated. Prioritize research, paper ideas and tools. Preserve the dark navy theme and use refined scientific illustrations selectively. Use the original FastMAPOL ATBD logo only for its documentation link when the asset is added.
+Keep the name and affiliation understated. Prioritize research, paper ideas and tools. Use a light theme by default, preserve the original dark navy theme as an option and use refined scientific illustrations selectively. Use the original FastMAPOL ATBD logo only for its documentation link when the asset is added.
 
 ## Next steps
 
